@@ -1,0 +1,16 @@
+# FIDE Laws of Chess text is copyrighted by FIDE; we don't redistribute it.
+# Run scripts/fetch_fide_laws.py to download it locally before ingesting.
+data/chess-rules/*.md
+data/chess-rules/*.txt
+data/chess-rules/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Env
+.env
